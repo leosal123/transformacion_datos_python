@@ -1,2 +1,3 @@
 # transformacion_datos_python
-Python Data Transformation Pipeline: Automated scripts for cleaning, standardizing, and enriching raw datasets into structured, production-ready data.
+
+Data transformation and exploratory data analysis (EDA) pipelines in Python. Includes automated scripts for cleaning, standardizing, and analyzing financial and order datasets using Jupyter Notebooks.
